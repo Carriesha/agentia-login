@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.log
+.idea/
+.vscode/
+__pycache__/
+.output/
+log.html
+report.html
+output.xml
