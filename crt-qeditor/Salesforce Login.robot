@@ -9,7 +9,7 @@ Resource            agentia_common.robot
 Login To Agentia Via Salesforce
     [Documentation]    Opens Agentia login, chooses Salesforce SSO, completes
     ...                username/password (and MFA/email if shown), then lands on home.
-    [Arguments]         ${org_username}=${SF_USERNAME}    ${org_password}=${SF_PASSWORD}    ${org_mfa}=${SF_MFA_SECRET}
+    [Arguments]         ${org_username}=${SF_USERNAME}    ${org_password}=${SF_PASSWORD}    ${org_mfa}=${MFA_SECRET}
     Open Agentia Login Page
     Click Salesforce Login Option
     Complete Salesforce Username Password Login    ${org_username}    ${org_password}
@@ -119,5 +119,5 @@ Handle Salesforce MFA Or Email Verification
         TypeText                Verification Code    ${verification_code}
         ClickText               Verify    timeout=10s
     ELSE
-        Fail    Salesforce asked for a verification code but neither SF_MFA_SECRET nor mail-reader variables were set.
+        Fail    Salesforce asked for a verification code but neither MFA_SECRET nor mail-reader variables were set.
     END
