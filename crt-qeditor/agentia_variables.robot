@@ -8,7 +8,7 @@ ${PASSWORD_WEBELEMENT}          //input[@id\="password"]
 
 ${SF_USERNAME}                  ${EMPTY}
 ${SF_PASSWORD}                  ${EMPTY}
-${SF_MFA_SECRET}                ${EMPTY}
+${MFA_SECRET}                ${EMPTY}
 
 ${GOOGLE_EMAIL}                 ${EMPTY}
 ${GOOGLE_PASSWORD}              ${EMPTY}
